@@ -296,7 +296,7 @@ Each commit message clearly describes the changes made and follows best practice
 
 ## Repository Link
 
-GitHub Repository: https://github.com/ashaamrut227-cmyk/OS-unit4-vcs.git
+GitHub Repository: https://github.com/Poojakanakappanavara/Unit4-OS.git
 ---
 
 ## Important: Running Commands
